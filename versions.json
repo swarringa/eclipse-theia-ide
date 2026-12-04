@@ -1,0 +1,239 @@
+{
+  "latest": "1.77.0",
+  "versions": {
+    "1.77.0": {
+      "x86_64-linux": {
+        "hash": "sha512-MpXRC+xfZEGMAfq5qEBmrsmH8TjM9JOThFi2oIgpPKnvSMhrAjOFZpW1nwNWkOIK/5UQADBme1SyVNfMff4shg==",
+        "url": "https://download.eclipse.org/theia/ide/1.77.0/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.76.1": {
+      "x86_64-linux": {
+        "hash": "sha512-QbiqDdGfLS1pG0eja9Jzph7ZTjdPmCJCXMV9CK7RaKpIS/EtbvC7W06xRxXrqYyL01cZTP2AGC2sqapmVBLJmg==",
+        "url": "https://download.eclipse.org/theia/ide/1.76.1/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.76.0": {
+      "x86_64-linux": {
+        "hash": "sha512-1aXsBstcO1vjvVnoTQnXObS1RZhUmGCE+KlckIZdhrypAtXfILQltQTH2MNWpeRuNGL+kV9GWcWQrGAhhhRLHA==",
+        "url": "https://download.eclipse.org/theia/ide/1.76.0/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.75.0": {
+      "x86_64-linux": {
+        "hash": "sha512-TStAikwpFHhcQiwOER3ioWs2uxGF+EDvfwBmvcCZJ0+nBU0F7unrsKgt9RHj8REnwZHL3OsMLgEOExMcxKWzPw==",
+        "url": "https://download.eclipse.org/theia/ide/1.75.0/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.74.100": {
+      "x86_64-linux": {
+        "hash": "sha512-TKU6+Gk2z3CoYOJ6926aJsjY9oRrDW6NATylAmtTXbq9m96AnI3325Uvga2jLRL9PV5+Ko6MlAGXiMmSx9eWrw==",
+        "url": "https://download.eclipse.org/theia/ide/1.74.100/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.73.100": {
+      "x86_64-linux": {
+        "hash": "sha512-UBUsWp5lha0xg+3jnkYcDgXdFL9KwEzth0Lr0qegZra7y1eoLhjxLvy/IWotnbb8A/XaJHptSfncWaF1u/ZXlw==",
+        "url": "https://download.eclipse.org/theia/ide/1.73.100/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.72.300": {
+      "x86_64-linux": {
+        "hash": "sha512-8LGjJzRxC//zY3UvBQOHsnPbgxyvYuPI3Dk7HE4tavnRdoKvVlq7AzyxGmFotrk6Xjqmj1nyv7kAka92QFlJ5A==",
+        "url": "https://download.eclipse.org/theia/ide/1.72.300/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.71.101": {
+      "x86_64-linux": {
+        "hash": "sha512-LbJIt4rO3tEtvsABrcQMtaaX1UEcxYfaRrpIVHl0DXTqwR17LnQ4WOObF7x0QkJFXIy9xdWZtCoMGcvU1GTclw==",
+        "url": "https://download.eclipse.org/theia/ide/1.71.101/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.70.200": {
+      "x86_64-linux": {
+        "hash": "sha512-1X8aa+MYCoNyrNYLUtJQbBTzZRhYIsPkwdv86zk21tnHZG80gCSipZxSGwyvCfGyGmxaxbEPXaOZwKBFdhbVBw==",
+        "url": "https://download.eclipse.org/theia/ide/1.70.200/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.69.0": {
+      "x86_64-linux": {
+        "hash": "sha512-/AZbw6YOiAXt3LirbcIV8Lu56D3wOP7+H2QqTi4WLQ1MBLd9untqYX0Cuf5lve8mmBKogluy0HBaxoO4mB84Hg==",
+        "url": "https://download.eclipse.org/theia/ide/1.69.0/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.68.201": {
+      "x86_64-linux": {
+        "hash": "sha512-i0aZPdCHWm8Rdw6u1r8dAAOZpV1YQCbJnSRd94u2xXC1YX5g8FY/TMbX9qKColCuctY2v/OzXnJwtVAv3YYL6A==",
+        "url": "https://download.eclipse.org/theia/ide/1.68.201/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.68.200": {
+      "x86_64-linux": {
+        "hash": "sha512-/jndX3wNObMa0JaA1eg3yWM/Dnzb5fzhzpVlBHLTwlP40F4sXj0NN4EPXchusbhq0EmEq9wA8FxEbSiugv+oKQ==",
+        "url": "https://download.eclipse.org/theia/ide/1.68.200/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.67.100": {
+      "x86_64-linux": {
+        "hash": "sha512-6HwZpYJfgxPqNNMNGgBY3DB3BTefhI2qfsftgSUKA5c4DBX0xLZuLLusg5L3ym8g6q2Ow0m9r37OZ8iaPneo6g==",
+        "url": "https://download.eclipse.org/theia/ide/1.67.100/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.66.200": {
+      "x86_64-linux": {
+        "hash": "sha512-VGBlTnN7YFfzo3kzVZFpjyvkI4uOIAJfUAMzUL5/SIv/AhJdHtTMcnCDBlk/CIDx2lTHo48xGk1O2OEMt8weMw==",
+        "url": "https://download.eclipse.org/theia/ide/1.66.200/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.65.100": {
+      "x86_64-linux": {
+        "hash": "sha512-4bwSTZnja1EiYXLgUOmx4B3HvXQmnzhmXjO2kFoeO+5z/F/XDvgVbbRGjKBR5avj+mlU6x7jbCmUUKo/yBZtzQ==",
+        "url": "https://download.eclipse.org/theia/ide/1.65.100/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.64.100": {
+      "x86_64-linux": {
+        "hash": "sha512-UAHKpJA7g5SuAlUF7tDUFatnZ03Oju2wwlZh6HyKWCkZJcbqU1y6jwCYWFrgi9DroXvNmtUV+rNfV/BTddM9Uw==",
+        "url": "https://download.eclipse.org/theia/ide/1.64.100/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.63.300": {
+      "x86_64-linux": {
+        "hash": "sha512-l9rlfUwMVp7fX2fv5/6Z3PTSzkmrYPvDDfdrakucH9bKo0tsm8tP9in5qgIjbK6HQqYWP4RAUsJCKg75zSl9rQ==",
+        "url": "https://download.eclipse.org/theia/ide/1.63.300/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.63.200": {
+      "x86_64-linux": {
+        "hash": "sha512-ppu3/fMb7gIq6K+pPjhsAIk5BwMQ+bDlzXXn6d7S9ZNeRI1cxQ/GDzz1BktaDtAx8hMNC50lFbL5uzvjfT/OCA==",
+        "url": "https://download.eclipse.org/theia/ide/1.63.200/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.62.200": {
+      "x86_64-linux": {
+        "hash": "sha512-Ro8MmkCvpoCA6iI+1DMoSpGjav0sNpcVLFMy0f8wC/Bk4Uno8eDl4bE1V8aERnZvnPEol5gIDEIZj5wJ5M4+Aw==",
+        "url": "https://download.eclipse.org/theia/ide/1.62.200/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.61.0": {
+      "x86_64-linux": {
+        "hash": "sha512-szA0Eutna+M1wg2GeEy8kttXkyZztFFubeiX9yREqE9rp9q/PztlvzKEApJTqPS01+g4TPmoTJb31AM3biZxMg==",
+        "url": "https://download.eclipse.org/theia/ide/1.61.0/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.60.200": {
+      "x86_64-linux": {
+        "hash": "sha512-Zw47A33PlztgXqjPW/odvIzC9g/5Ncew3b/G/GWRwCobGfq43xeGWQHD4CXINhI+CETAriqCBoi/uIHQ20uhtg==",
+        "url": "https://download.eclipse.org/theia/ide/1.60.200/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.60.100": {
+      "x86_64-linux": {
+        "hash": "sha512-aVnyoB6nG5HstgqJ4lvgPqYKoyxf2hY5CLO2KxetHUK0Kl0tlrONVpNQ3KgSDAToL1gwSyW5Dw1BWqhd7Zuirw==",
+        "url": "https://download.eclipse.org/theia/ide/1.60.100/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.59.1": {
+      "x86_64-linux": {
+        "hash": "sha512-cF0tzcEU+aH3/MjoBaey6PgylpIfeHHz3njMzgM/SNeyEZLyuisozSx0P8kMwfx6GCZBnQGZanv3tQkUr8/JYw==",
+        "url": "https://download.eclipse.org/theia/ide/1.59.1/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.58.300": {
+      "x86_64-linux": {
+        "hash": "sha512-x3zCN51x2oVwr1ygb/2c+PIc7jvk9210cU0xNSI249K2dGnZtz2O+A35KRDALx/5KIwYT/8w8lzd7VgEu3cTdA==",
+        "url": "https://download.eclipse.org/theia/ide/1.58.300/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.58.100": {
+      "x86_64-linux": {
+        "hash": "sha512-/9EqJVI3o75lyPwsV3SfDBJnf5+RXD1dUiWiSwOF5PGy0M78v22xuPlmOof+XLtTWoVZwD4ntGFaNVGbvE1NqA==",
+        "url": "https://download.eclipse.org/theia/ide/1.58.100/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.57.100": {
+      "x86_64-linux": {
+        "hash": "sha512-LTfVXIoq42JY5UxHUitDW9E/fppEbu+MYagDjhETQYRWKcQeVKp/dqW05NlWoTe8U7r3fyBcQSNgsa1l1fl5rA==",
+        "url": "https://download.eclipse.org/theia/ide/1.57.100/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.57.0": {
+      "x86_64-linux": {
+        "hash": "sha512-idL036DyyMJnFQd3rKCLYVndccg8mT7n0c052civKCkJ6xAGXuWJqD/FMvLkweNdoMu2sq8trIZSdf863SOi+A==",
+        "url": "https://download.eclipse.org/theia/ide/1.57.0/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.56.2": {
+      "x86_64-linux": {
+        "hash": "sha512-i6Z5guZtyQrgp571UNHhb2ODuhsp8RKoOPP6KilfJcACLgOfcXCmT3XFqhQcemOWhpNRc5V6GLOdoQbMC+vJNw==",
+        "url": "https://download.eclipse.org/theia/ide/1.56.2/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.56.1": {
+      "x86_64-linux": {
+        "hash": "sha512-dOOFvmSGdV1Yu84uepU7MGI/1OS8GY9YEvt7CN16o0qa5Wd/dz9s2YkYIYziRmrcXQAaRHP8tovyen9A4P+qbg==",
+        "url": "https://download.eclipse.org/theia/ide/1.56.1/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.55.0": {
+      "x86_64-linux": {
+        "hash": "sha512-L90fXfpE+Exs0W+b/1RBHdlCIP2aG0ZyI+U5+NqtR1fl26No8/OxrY5WQqCY1WtNLzpxwNEfE83uZ+HEkS5SHA==",
+        "url": "https://download.eclipse.org/theia/ide/1.55.0/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.54.0": {
+      "x86_64-linux": {
+        "hash": "sha512-gOn6MN8LzcMMHvmRYgxvEgbTgUE7NV4vclJ4id56VaGdXhyFVFN2BUmvJ0txR2LLZGySJqrHHacgKXWDeBXUEw==",
+        "url": "https://download.eclipse.org/theia/ide/1.54.0/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.53.200": {
+      "x86_64-linux": {
+        "hash": "sha512-4SDWENK0sYaWIVpOYJrFO45e749ByJMkqVvisBpzqHI19gWUuMp/KJ4nrRrSj9b3O6YVxqhmUYI/0+K2bxtu8g==",
+        "url": "https://download.eclipse.org/theia/ide/1.53.200/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.52.0": {
+      "x86_64-linux": {
+        "hash": "sha512-3tuJc0JPyyl8S7Na18vCmjlmSn1vTncl6mVrJG5iDo010DyFBfBCWbCQ4YgF/Z7xfwFnrqdAHM+95VXRtmSRxA==",
+        "url": "https://download.eclipse.org/theia/ide/1.52.0/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.51.0": {
+      "x86_64-linux": {
+        "hash": "sha512-2XUZ+EhnBr8YxtHqABAEprLWtZGFHavRiaBMgGPoNZLIbRJmeNY6MdlhWvZ/m+C3ZCC8vnSv3GZ1gCHR+YOTQg==",
+        "url": "https://download.eclipse.org/theia/ide/1.51.0/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.50.100": {
+      "x86_64-linux": {
+        "hash": "sha512-yRoJpJEYFqgboYoEKp8PRhnbESJQtZaTDawumookRpRuWRKD4mUcqmdxE9mj9U4YSBC4Nso7hPEmDFQveGKD4w==",
+        "url": "https://download.eclipse.org/theia/ide/1.50.100/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.49.101": {
+      "x86_64-linux": {
+        "hash": "sha512-wsU5lYOlYbIRUOPl0jfD+HDaLr66e7DS0kZDVzPns35eor+OJyNYzsPmthjQCiHUE8X0CSqW5s70vn1nlWiArA==",
+        "url": "https://download.eclipse.org/theia/ide/1.49.101/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.49.100": {
+      "x86_64-linux": {
+        "hash": "sha512-yjwiLx7q1Hss2O2GewQ/fwvxh6UC2ksH5rrSn1/soQf2w/bmkf6JGfRThfGxZZRGpXPQEz7KeFZDXqlYMkTDPw==",
+        "url": "https://download.eclipse.org/theia/ide/1.49.100/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.48.300": {
+      "x86_64-linux": {
+        "hash": "sha512-4pOVRr8Vwqa6iqlyqDRPJLMpJPG5S/IzAjAqgjuCQJAw00e5ppHeM3yO/lRHplhNg1GbUC9mPRQFFZqFnWj0pQ==",
+        "url": "https://download.eclipse.org/theia/ide/1.48.300/linux/TheiaIDE.AppImage"
+      }
+    },
+    "1.47.100": {
+      "x86_64-linux": {
+        "hash": "sha512-/Iz7sEt1GvefDwIGTnVow4862ZwboJbZkclkBlS5iuAFO5ZnAOL0n5HcIgrmNoYT61ZhCfd/ZJu9qroXdcEcPA==",
+        "url": "https://download.eclipse.org/theia/ide/1.47.100/linux/TheiaIDE.AppImage"
+      }
+    }
+  }
+}

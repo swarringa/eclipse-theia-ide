@@ -1,0 +1,69 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    # Weekly: rebuild every pinned version against the locked nixpkgs.
+    - cron: "0 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: cachix/install-nix-action@v31
+        with:
+          github_access_token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Check formatting
+        run: nix fmt -- --ci
+
+      - name: Flake check (builds the latest version and the smoke test)
+        run: nix flake check -L
+
+      - name: Build the latest version
+        run: nix build .#default -L
+
+  list-versions:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    outputs:
+      versions: ${{ steps.list.outputs.versions }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: cachix/install-nix-action@v31
+        with:
+          github_access_token: ${{ secrets.GITHUB_TOKEN }}
+
+      - id: list
+        run: |
+          versions=$(nix eval --json .#legacyPackages.x86_64-linux.theiaIdeVersions --apply builtins.attrNames)
+          echo "versions=$versions" >> "$GITHUB_OUTPUT"
+
+  build-all-versions:
+    needs: list-versions
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        version: ${{ fromJSON(needs.list-versions.outputs.versions) }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: cachix/install-nix-action@v31
+        with:
+          github_access_token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Build ${{ matrix.version }}
+        env:
+          VERSION: ${{ matrix.version }}
+        run: nix build ".#legacyPackages.x86_64-linux.theiaIdeVersions.\"$VERSION\"" -L --no-link

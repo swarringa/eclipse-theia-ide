@@ -1,0 +1,67 @@
+name: Update Theia IDE versions
+
+on:
+  schedule:
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+    inputs:
+      verify:
+        description: Download every pinned AppImage again and fail on hash mismatches
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: update-versions
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: cachix/install-nix-action@v31
+        with:
+          github_access_token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Update versions.json
+        id: update
+        env:
+          VERIFY: ${{ inputs.verify }}
+        run: |
+          args=(--summary-file "$RUNNER_TEMP/summary.md")
+          if [ "$VERIFY" = "true" ]; then
+            args+=(--verify)
+          fi
+          nix run .#update-versions -- "${args[@]}"
+
+          if git diff --quiet -- versions.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            added=$(sed -n 's/^- \([0-9.]*\) .*/\1/p' "$RUNNER_TEMP/summary.md" | sort -uV | paste -sd' ' | sed 's/ /, /g')
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            echo "title=theia-ide: add ${added:-new versions}" >> "$GITHUB_OUTPUT"
+          fi
+
+      # Builds the new latest version and runs the smoke test, so a release
+      # that does not package cleanly never turns into a PR.
+      - name: Check the flake
+        if: steps.update.outputs.changed == 'true'
+        run: nix flake check -L
+
+      # PRs opened with GITHUB_TOKEN do not trigger other workflows (ci.yml).
+      # Use a PAT or GitHub App token here if CI should run on them as well.
+      - name: Open pull request
+        if: steps.update.outputs.changed == 'true'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: auto/update-versions
+          delete-branch: true
+          add-paths: versions.json
+          commit-message: ${{ steps.update.outputs.title }}
+          title: ${{ steps.update.outputs.title }}
+          body-path: ${{ runner.temp }}/summary.md
